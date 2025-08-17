@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p src-tauri/migrations)",
+      "Bash(pnpm tauri build)",
+      "Bash(pnpm install)",
+      "Bash(Y)",
+      "Bash(pnpm install --force)"
+    ],
+    "deny": []
+  }
+}
